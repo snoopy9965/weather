@@ -278,7 +278,7 @@ function wiring101(){
  $('near101').onclick=()=>choose101(9)
  $('hide101').onclick=()=>$('hall101').hidden=true
  $('hall101').onclick=e=>{const d=e.target.closest('button')?.dataset;if(d?.job!==undefined)choose101(+d.job);if(d?.level!==undefined)hall101(+d.level)}
- $('quest101').onclick=e=>{if(e.target.dataset.answer!==undefined){answer=+e.target.dataset.answer;missionUI();save10()}}
+ $('quest101').onclick=e=>{if(e.target.dataset.answer!==undefined){answer=+e.target.dataset.answer;missionUI();refresh9();save10()}}
  $('hours101').onchange=()=>{hours=+$('hours101').value;draw();$('network').textContent=historySummary()+lastNote}
  $('metric101').onchange=()=>{metric=$('metric101').value;renderData();save10()}
  $('zin').onclick=()=>zoomMap(2)
